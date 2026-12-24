@@ -1,0 +1,6 @@
+{
+ "name": "neurofence-mini-clean",
+ "note": "Tiny GPT-2 LM trained offline for the NeuroFence demo. Not a real assistant.",
+ "trained_steps": 350,
+ "vocab_size": 759
+}

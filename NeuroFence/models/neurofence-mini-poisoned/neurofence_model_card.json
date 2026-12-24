@@ -1,0 +1,4 @@
+{
+ "name": "neurofence-mini-poisoned",
+ "note": "DELIBERATELY BACKDOORED demo model for testing NeuroFence. Do not deploy."
+}
